@@ -1,0 +1,13 @@
+stores,pattern,run,ops_s
+1,distinct,1,1972575
+1,distinct,2,1713757
+1,distinct,3,1640546
+1,hot,1,1775658
+1,hot,2,1749395
+1,hot,3,1992017
+8,distinct,1,7108280
+8,distinct,2,5921837
+8,distinct,3,7558721
+8,hot,1,1751672
+8,hot,2,2065027
+8,hot,3,2162746

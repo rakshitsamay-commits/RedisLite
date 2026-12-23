@@ -1,0 +1,6 @@
+level=info event=ready port=57758 workers=4
+MSET b'ERR AOF record too large'
+level=info event=stopped
+level=info event=ready port=57762 workers=4
+level=info event=stopped
+Live and recovered key counts: 130

@@ -1,0 +1,32 @@
+[
+  {
+    "connections": 100,
+    "handles": 77,
+    "rss_bytes": 5787648
+  },
+  {
+    "connections": 200,
+    "handles": 77,
+    "rss_bytes": 5799936
+  },
+  {
+    "connections": 300,
+    "handles": 77,
+    "rss_bytes": 5808128
+  },
+  {
+    "connections": 400,
+    "handles": 77,
+    "rss_bytes": 5816320
+  },
+  {
+    "connections": 500,
+    "handles": 77,
+    "rss_bytes": 5816320
+  },
+  {
+    "connections": 600,
+    "handles": 77,
+    "rss_bytes": 5816320
+  }
+]

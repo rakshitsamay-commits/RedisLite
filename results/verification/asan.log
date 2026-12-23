@@ -1,0 +1,79 @@
+Start testing: Dec 17 13:33 India Standard Time
+----------------------------------------------------------
+1/4 Testing: unit
+1/4 Test: unit
+Command: "./asan/Release/unit.exe"
+Directory: ./asan
+"unit" start time: Dec 17 13:33 India Standard Time
+Output:
+----------------------------------------------------------
+unit checks passed
+<end of output>
+Test time =   1.19 sec
+----------------------------------------------------------
+Test Passed.
+"unit" end time: Dec 17 13:33 India Standard Time
+"unit" time elapsed: 00:00:01
+----------------------------------------------------------
+
+2/4 Testing: integration
+2/4 Test: integration
+Command: "C:/Program Files/Python313/python.exe" "./tests/system_test.py" "./asan/Release/server.exe" "integration"
+Directory: ./asan
+"integration" start time: Dec 17 13:33 India Standard Time
+Output:
+----------------------------------------------------------
+level=info event=ready port=51355 workers=1
+level=info event=stopped
+<end of output>
+Test time =   1.64 sec
+----------------------------------------------------------
+Test Passed.
+"integration" end time: Dec 17 13:33 India Standard Time
+"integration" time elapsed: 00:00:01
+----------------------------------------------------------
+
+3/4 Testing: recovery
+3/4 Test: recovery
+Command: "C:/Program Files/Python313/python.exe" "./tests/system_test.py" "./asan/Release/server.exe" "recovery"
+Directory: ./asan
+"recovery" start time: Dec 17 13:33 India Standard Time
+Output:
+----------------------------------------------------------
+level=info event=ready port=51362 workers=4
+level=warn event=truncated_tail
+level=info event=ready port=51366 workers=4
+level=info event=stopped
+level=warn event=truncated_tail
+level=info event=ready port=51370 workers=4
+level=info event=stopped
+level=error event=fatal reason="AOF I/O or integrity failure"
+<end of output>
+Test time =   1.92 sec
+----------------------------------------------------------
+Test Passed.
+"recovery" end time: Dec 17 13:33 India Standard Time
+"recovery" time elapsed: 00:00:01
+----------------------------------------------------------
+
+4/4 Testing: stress
+4/4 Test: stress
+Command: "C:/Program Files/Python313/python.exe" "./tests/system_test.py" "./asan/Release/server.exe" "stress"
+Directory: ./asan
+"stress" start time: Dec 17 13:33 India Standard Time
+Output:
+----------------------------------------------------------
+level=info event=ready port=51374 workers=4
+level=info event=stopped
+level=info event=ready port=51520 workers=4
+level=info event=stopped
+100 x 1000 = 100000
+<end of output>
+Test time =   5.76 sec
+----------------------------------------------------------
+Test Passed.
+"stress" end time: Dec 17 13:33 India Standard Time
+"stress" time elapsed: 00:00:05
+----------------------------------------------------------
+
+End testing: Dec 17 13:33 India Standard Time

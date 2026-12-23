@@ -1,0 +1,35 @@
+[1/8] Processing file ./src\database.cpp.
+2 warnings generated.
+[2/8] Processing file ./src\journal.cpp.
+7 warnings generated.
+[3/8] Processing file ./src\protocol.cpp.
+8 warnings generated.
+[4/8] Processing file ./src\net.cpp.
+8 warnings generated.
+[5/8] Processing file ./src\server.cpp.
+12 warnings generated.
+[6/8] Processing file ./client\main.cpp.
+12 warnings generated.
+[7/8] Processing file ./tests\unit.cpp.
+16 warnings generated.
+[8/8] Processing file ./benchmarks\locks.cpp.
+16 warnings generated.
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\filesystem:2642:20: warning: '_Create_data' used after it was moved [bugprone-use-after-move]
+ 2642 |             return _Create_data._Status._Error;
+      |                    ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\filesystem:2640:25: note: move occurred here
+ 2640 |                 _Impl = _STD make_shared<_Dir_enum_kind>(_STD move(_Create_data), _Options);
+      |                         ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\yvals_core.h:1937:17: note: expanded from macro '_STD'
+ 1937 | #define _STD    ::std::
+      |                 ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\filesystem:4158:17: warning: '_Temp' used after it was moved [bugprone-use-after-move]
+ 4158 |                 _Temp.clear();
+      |                 ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\filesystem:4163:29: note: move occurred here
+ 4163 |                     _Result = _STD move(_Temp);
+      |                             ^
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\filesystem:4158:17: note: the use happens in a later loop iteration than the move
+ 4158 |                 _Temp.clear();
+      |                 ^
+Suppressed 4 warnings (4 with check filters).

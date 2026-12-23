@@ -1,0 +1,10 @@
+/build*/
+/asan/
+/data/
+/out/
+__pycache__/
+*.aof*
+*.user
+*.pyc
+/verify/
+/results/latest/

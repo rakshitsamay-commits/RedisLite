@@ -1,0 +1,31 @@
+level=info event=ready port=57754 workers=4
+MSET b'ERR storage failure'
+level=error event=fatal reason="storage failure"
+Traceback (most recent call last):
+  File "./tests\system_test.py", line 79, in server
+    yield port, p
+  File "./tests\large_batch.py", line 25, in probe
+    c("MSET", *args)
+    ~^^^^^^^^^^^^^^^
+  File "./tests\system_test.py", line 50, in __call__
+    return self.read()
+           ~~~~~~~~~^^
+  File "./tests\system_test.py", line 43, in read
+    raise ValueError(body)
+ValueError: b'ERR storage failure'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "./tests\large_batch.py", line 41, in <module>
+    probe(Path(sys.argv[1]).resolve())
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./tests\large_batch.py", line 19, in probe
+    with server(exe, root, *options) as (port, _), closing(Client(port)) as c:
+         ~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "./tests\system_test.py", line 90, in server
+    raise RuntimeError(f'unclean shutdown with {p.returncode}')
+RuntimeError: unclean shutdown with 1

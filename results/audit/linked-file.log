@@ -1,0 +1,6 @@
+test_compaction_does_not_truncate_linked_file (__main__.Audit.test_compaction_does_not_truncate_linked_file) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.396s
+
+OK

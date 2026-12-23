@@ -1,0 +1,142 @@
+Start testing: Dec 17 13:54 India Standard Time
+----------------------------------------------------------
+1/6 Testing: unit
+1/6 Test: unit
+Command: "./build-audit-asan/Release/unit.exe"
+Directory: ./build-audit-asan
+"unit" start time: Dec 17 13:54 India Standard Time
+Output:
+----------------------------------------------------------
+unit checks passed
+<end of output>
+Test time =   1.20 sec
+----------------------------------------------------------
+Test Passed.
+"unit" end time: Dec 17 13:54 India Standard Time
+"unit" time elapsed: 00:00:01
+----------------------------------------------------------
+
+2/6 Testing: benchmark_contract
+2/6 Test: benchmark_contract
+Command: "C:/Program Files/Python313/python.exe" "./tests/benchmark_test.py"
+Directory: ./build-audit-asan
+"benchmark_contract" start time: Dec 17 13:54 India Standard Time
+Output:
+----------------------------------------------------------
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.029s
+
+OK
+<end of output>
+Test time =   0.26 sec
+----------------------------------------------------------
+Test Passed.
+"benchmark_contract" end time: Dec 17 13:54 India Standard Time
+"benchmark_contract" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/6 Testing: audit
+3/6 Test: audit
+Command: "C:/Program Files/Python313/python.exe" "./tests/audit.py" "./build-audit-asan/Release/server.exe"
+Directory: ./build-audit-asan
+"audit" start time: Dec 17 13:54 India Standard Time
+Output:
+----------------------------------------------------------
+test_atomic_pairs_during_rewrite_and_replay (__main__.Audit.test_atomic_pairs_during_rewrite_and_replay) ... level=info event=ready port=52055 workers=4
+level=info event=stopped
+ok
+test_background_expiry (__main__.Audit.test_background_expiry) ... ok
+test_cli_rejects_partial_port (__main__.Audit.test_cli_rejects_partial_port) ... level=info event=ready port=52075 workers=4
+level=info event=stopped
+ok
+test_compaction_does_not_truncate_linked_file (__main__.Audit.test_compaction_does_not_truncate_linked_file) ... skipped 'hard link unavailable (errno 13)'
+test_exclusive_writer_survives_rewrite (__main__.Audit.test_exclusive_writer_survives_rewrite) ... ok
+test_fixture_reports_unexpected_exit (__main__.Audit.test_fixture_reports_unexpected_exit) ... level=info event=ready port=52082 workers=4
+ok
+test_impossible_frame_rejected_without_body (__main__.Audit.test_impossible_frame_rejected_without_body) ... ok
+test_oversize_mget_is_side_effect_free (__main__.Audit.test_oversize_mget_is_side_effect_free) ... ok
+test_pipeline_backpressure_and_quit (__main__.Audit.test_pipeline_backpressure_and_quit) ... ok
+test_randomized_lru_against_model (__main__.Audit.test_randomized_lru_against_model) ... ok
+test_replay_expired_versions_and_recreation (__main__.Audit.test_replay_expired_versions_and_recreation) ... ok
+test_truncated_batch_and_second_restart (__main__.Audit.test_truncated_batch_and_second_restart) ... level=warn event=truncated_tail
+level=warn event=truncated_tail
+level=warn event=truncated_tail
+level=warn event=truncated_tail
+level=warn event=truncated_tail
+level=warn event=truncated_tail
+ok
+test_unsigned_frame_lengths (__main__.Audit.test_unsigned_frame_lengths) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 9.169s
+
+OK (skipped=1)
+<end of output>
+Test time =   9.30 sec
+----------------------------------------------------------
+Test Passed.
+"audit" end time: Dec 17 13:54 India Standard Time
+"audit" time elapsed: 00:00:09
+----------------------------------------------------------
+
+4/6 Testing: integration
+4/6 Test: integration
+Command: "C:/Program Files/Python313/python.exe" "./tests/system_test.py" "./build-audit-asan/Release/server.exe" "integration"
+Directory: ./build-audit-asan
+"integration" start time: Dec 17 13:54 India Standard Time
+Output:
+----------------------------------------------------------
+level=info event=ready port=52166 workers=1
+level=info event=stopped
+<end of output>
+Test time =   1.59 sec
+----------------------------------------------------------
+Test Passed.
+"integration" end time: Dec 17 13:54 India Standard Time
+"integration" time elapsed: 00:00:01
+----------------------------------------------------------
+
+5/6 Testing: recovery
+5/6 Test: recovery
+Command: "C:/Program Files/Python313/python.exe" "./tests/system_test.py" "./build-audit-asan/Release/server.exe" "recovery"
+Directory: ./build-audit-asan
+"recovery" start time: Dec 17 13:54 India Standard Time
+Output:
+----------------------------------------------------------
+level=info event=ready port=52173 workers=4
+level=warn event=truncated_tail
+level=info event=ready port=52177 workers=4
+level=info event=stopped
+level=warn event=truncated_tail
+level=info event=ready port=52181 workers=4
+level=info event=stopped
+<end of output>
+Test time =   1.87 sec
+----------------------------------------------------------
+Test Passed.
+"recovery" end time: Dec 17 13:54 India Standard Time
+"recovery" time elapsed: 00:00:01
+----------------------------------------------------------
+
+6/6 Testing: stress
+6/6 Test: stress
+Command: "C:/Program Files/Python313/python.exe" "./tests/system_test.py" "./build-audit-asan/Release/server.exe" "stress"
+Directory: ./build-audit-asan
+"stress" start time: Dec 17 13:54 India Standard Time
+Output:
+----------------------------------------------------------
+level=info event=ready port=52185 workers=4
+level=info event=stopped
+level=info event=ready port=52329 workers=4
+level=info event=stopped
+100 x 1000 = 100000
+<end of output>
+Test time =   6.01 sec
+----------------------------------------------------------
+Test Passed.
+"stress" end time: Dec 17 13:54 India Standard Time
+"stress" time elapsed: 00:00:06
+----------------------------------------------------------
+
+End testing: Dec 17 13:54 India Standard Time
